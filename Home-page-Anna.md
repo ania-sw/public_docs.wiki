@@ -154,9 +154,85 @@ _time pressure. Otherwise, people will burn out themselves quickly and will lose
 3. When would you be satisfied with your progress of the Minimum Viable Product
 implementation and why?
 
-_I would be satisfied when MVP would bring an adding value for the customer so that client’s goals can be met. In addition, it should be done within given time, budget and with proper quality._
+_I would be satisfied when MVP would bring an adding value for the customer so that client’s goals can be met. In addition, MVP should be delivered within given time, budget and with proper quality._
+
+***
+
+### D) Team Lead option ###
+
+If you also want to become the Team Lead of your team in addition to being Product Owner, please also complete this section.
+
+Your context:
+* the team consists of one Product Owner, Software Architect and 3 to 7 Full Stack developers
+* one to three projects are executed in parallel, each lasting from 3 months to 3 years (most of the time orders are done with a scope of 1 to 2 years only)
+* the projects are being implemented using Scrum with two week Sprints
+* team language English
+* remote team
+
+Please describe based on this context (10 Points per question possible, split equally on answers and justification (whenever asked for why)):
+
+***
+1. What do you think is important for the team and why?
+
+* _It is important for the team to have clear scope and priorities so that they could plan their work accordingly_
+* _Open and healthy working atmosphere is essential for all team members. It makes that people like working on new challenges together._
+* _Team wants to work on interesting project with newest technologist so that they could gain new skills and develop themselves._
 
 
+***
+
+2. Which meetings would you hold with the team and how would you structure them? Why?
+
+* _Daily 15 min each day: Dev Team is an owner of it, PO is just a listener_
+* _Refinement: on demand, I prefer once or twice per week:_
+  * _PO prepares stories_
+  * _DevTeam goes into details, splits them into tasks and estimates_
+    _them_
+* _Demo: at the end of each sprint_
+  * _DevTeam presents the results_
+* _Retro: once per sprint to improve the delivery process_
+  * _Everyone can facilitate the meeting o I prefer the answer to 3 questions:_
+  * _Likes/dislikes/action points_
+* _1:1 once per month to share and get the feedback_
+
+***
+3. Have you already led a team in the past? If yes, please describe your experience briefly.
+
+_I led a team as a PO. I had 1:1, while I was giving feedback. I had to also raise some performance issues to line manager of dev team. However, I have never been a line manager of team members. I’m also not capable to check code quality delivered by the team._
+
+
+***
+4. Please describe your experience with good and bad leadership in the past and
+explain why you think of something as good or bad.
+
+**_Good:_**
+
+* _Good leader encourages you to gaining an experience and new skills_
+* _Good leader appreciates your hard work_
+* _Good leader can give you constructive feedback_
+* _Good leader can guide you but doesn’t need to give you ready solutions_
+* _Good leader inspires by his example_
+* _Good leader can engage you_
+
+**_Bad_**
+
+* _Bad leader micromanages you_
+* _Bad leader doesn’t give the recognition to your work_
+* _Bad leader takes credit for the team_
+* _Bad leader doesn’t care about your development_
+* _Bad leader puts you under time pressure_
+
+
+***
+5. Why do you think it is rewarding to be a Team Lead?
+
+_It is rewarding because you can observe how people progress and develop themselves thanks to your support and recommendations._
+
+### Result ###
+
+The answers to these questions should be provided in a structured document that is well readable and shared with us via email.
+
+**Good luck with your work and we look forward to seeing your results!**
 
 
 
