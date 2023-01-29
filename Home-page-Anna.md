@@ -73,9 +73,7 @@ during the first workshop to demonstrate already some understanding of a similar
 5. Auch wenn die ganze Projektdokumentation auf Englisch erfolgt und Ihr Team
 Englisch spricht: die Sprache für den ersten Anforderungsworkshop ist überwiegend Deutsch, da sich der Kunde damit wohler fühlt. Haben Sie solche Projekte in der Vergangenheit bereits erlebt und wenn ja, wie war Ihre Erfahrung damit?
 
-_Ja, ich habe in der Vergangenheit mit ähnlichen Situationen zu tun gehabt. Der Kundenkomfort ist sehr wichtig. Ich würde das Thema jedoch flexibel angehen. Wenn es im Team deutschsprachige Personen gibt, würde ich einen Workshop nur mit diesem Teil des Teams organisieren. Wenn jedoch das gesamte Team nur Englisch spricht, würde ich_
-_2_
-_vorschlagen, dass wir versuchen, uns auf Englisch zu unterhalten. Ich würde dem Kunden jedoch vorschlagen, Deutsch zu sprechen, wenn es für ihn bequemer ist, zum Beispiel bei der Beschreibung technischer Themen._
+_Ja, ich habe in der Vergangenheit mit ähnlichen Situationen zu tun gehabt. Der Kundenkomfort ist sehr wichtig. Ich würde das Thema jedoch flexibel angehen. Wenn es im Team deutschsprachige Personen gibt, würde ich einen Workshop nur mit diesem Teil des Teams organisieren. Wenn jedoch das gesamte Team nur Englisch spricht, würde ich vorschlagen, dass wir versuchen, uns auf Englisch zu unterhalten. Ich würde dem Kunden jedoch vorschlagen, Deutsch zu sprechen, wenn es für ihn bequemer ist, zum Beispiel bei der Beschreibung technischer Themen. Diese Auszüge werden später für den Rest des Teams übersetzt_
 
 ***
 
