@@ -25,13 +25,13 @@ What is important:
 * _It is essential to understand what **goal** we want to achieve and what are the_
 _customer’s needs. Based on that we should collect requirements so that Demicon could manage the work accordingly_
 * _Define persona(s) with details, goals, values to manage customer’s expectations_
-* _Use some techniques to understand what problem we are solving and what is an adding value for the client. We should also get to know the bigger context and then gather requirements_
+* _Use some below mentioned techniques to understand what problem we are solving and what is an adding value for the client. We should also get to know the bigger context and then gather requirements_
    * _**user journey** to understand as-is process_
    * _**user story map** to understand process(what user do) and products_
      _(how we implement this) User story map technique will allow us to divide the work into versions (releases) with goals so that we can 
      work out the release plan_
    * _**process map and flow chart** to understand the existing system and how the system is going to change once we have a product_
-   * _**impact map** to identify persona’s pain points,impact and toget the broader context_
+   * _**impact map** to identify persona’s pain points, impact and to get the broader context_
    * _**value stream mapping** is diagraming every step involved in the material and information flows needed to bring a product from order to 
       delivery_
 * _Agree on requirements priorities using e.g. **MoSCoW**  method_
@@ -50,13 +50,13 @@ _customer’s needs. Based on that we should collect requirements so that Demico
 * _How are we going to communicate? Propose communication plan within the project to keep the transparency_
 * _How are we going to handle and document potential scope changes in the project? I would propose to establish change process for that which helps to control creeping scope_
 * _Is there any release process in customer’s company which Demicon needs to follow?_
-* _How User Acceptance Tests will be organized? Who will provide us test data?_
+* _How User Acceptance Tests and test data will be organised?_
 
 ***
 3. Which suggestions would you make to the customer and why?
 
 * _Priorities need to be set first, so that we are bringing adding value and team’s work is well structured_
-* _It has to be verified how scheduled releases suits to 3-month release cycles and team’s velocity_
+* _It has to be verified how scheduled releases suit to 3-month release cycles and team’s velocity_
 * _Please share your remarks to our work on regular basis so that we could better adjust to your needs_
 * _Please describe what do you want to achieve, and we will propose how._
 
@@ -94,7 +94,7 @@ Please describe based on the work above and your context (10 Points per question
 1. What do you think should be your next steps now and why?
 * _Define with customer what is in scope of MVPs, agree on acceptance criteria ( to check if goal was met) and priorities_
 * _Consult an architect on how the solution is to be implemented_
-* _Estimate the scope with the team (e.g., in Man-Days, SP or t-shirt sizes_
+* _Roughly estimate the scope with the team (e.g., in Man-Days, SP or t-shirt sizes_
 _depended on customer’s needs)_
 
 ``Remark: Sometimes team must do some spikes, PoC to give more precise estimates``
@@ -110,13 +110,13 @@ _depended on customer’s needs)_
 * _PO cannot estimate the scope without team's inputs_
 * _PO needs to be transparent among customer and team so that everyone knows how the project progresses_
 * _PO should organise the work in proper way so that Dev Team doesn’t need_
-_to work under constant time pressure and feel committed to their work_
+_to work under constant time pressure and feels committed to their work_
 
 
 ***
 3. When would you be satisfied with your follow-up work and why?
 
-_By the end of this workshop I would be satisfied having defined scope for MVP with priorities + AC, agreed estimates with the team and roadmap’s draft._
+_By the end of this workshop I would be satisfied having defined scope for MVP with priorities + AC, agreed rough estimates with the team and roadmap’s draft._
 
 ***
 
@@ -144,7 +144,7 @@ Please describe based on the work you did above (10 Points per question possible
 2. What should you avoid doing or saying to the customer or the team and why?
 
 * _We can never say to the customer that we don’t deliver something. It is all_
-_the matter of proper tasks prioritization and timelines adustments._
+_the matter of proper tasks prioritisation and timelines adjustments._
 * _Overpromising to the customer as described above_
 * _PO must be a leader for the team and cannot put them under constant_
 _time pressure. Otherwise, people will burn out themselves quickly and will lose respect to their PO._
@@ -191,8 +191,9 @@ Please describe based on this context (10 Points per question possible, split eq
 * _Demo: at the end of each sprint_
   * _DevTeam presents the results_
 * _Retro: once per sprint to improve the delivery process_
-  * _Everyone can facilitate the meeting o I prefer the answer to 3 questions:_
-  * _Likes/dislikes/action points_
+  * _Everyone can facilitate the meeting_
+  * _I prefer the answer to 3 questions:_
+    * _Likes/dislikes/action points_
 * _1:1 once per month to share and get the feedback_
 
 ***
