@@ -89,10 +89,72 @@ After a very successful first (remote) Requirements Workshop with the customer �
 
 Please describe based on the work above and your context (10 Points per question possible, split equally on answers and justification (whenever asked for why)):
 
+***
+
+1. What do you think should be your next steps now and why?
+* _Define with customer what is in scope of MVPs, agree on acceptance criteria ( to check if goal was met) and priorities_
+* _Consult an architect on how the solution is to be implemented_
+* _Estimate the scope with the team (e.g., in Man-Days, SP or t-shirt sizes_
+_depended on customer’s needs)_
+
+``Remark: Sometimes team must do some spikes, PoC to give more precise estimates``
+* _Propose roadmap for MVP to the customer adding some contingency e.g. 20%_
+
+***
+
+2. What should you avoid doing or saying to the customer or the team and why?
+
+* _PO cannot refuse the client delivery of some features. It is a matter of prioritising and scheduling. By additional scope Change Request may be raised and estimated or scope can be adjusted._
+* _However PO cannot overpromise unrealistic things to the customer because otherwise she/he would lose his and team's credibility._
+* _PO needs to understand what’s in scope to communicate it to the team_
+* _PO cannot estimate the scope without team's inputs_
+* _PO needs to be transparent among customer and team so that everyone knows how the project progresses_
+* _PO should organise the work in proper way so that Dev Team doesn’t need_
+_to work under constant time pressure and feel committed to their work_
 
 
+***
+3. When would you be satisfied with your follow-up work and why?
+
+_By the end of this workshop I would be satisfied having defined scope for MVP with priorities + AC, agreed estimates with the team and roadmap’s draft._
+
+***
 
 
+### C) Minimum Viable Product ###
+
+Congratulations, the customer “DemiCars” just ordered the budget for the Minimum Viable Product implementation.
+Please describe based on the work you did above (10 Points per question possible, split equally on answers and justification (whenever asked for why)):
+
+***
+
+1. What do you think should be your next steps now and why?
+
+* _Roadmap has been already defined during follow-up workshop_
+* _Specifying the work for the team_
+   * _Defining epics and the user stories for the team (methods **3 cards, Invest, SMART**)_
+   * _Prioritizing MVP backlog_
+   * _More precise estimation with the team_
+* _MVP delivery within coming sprints_
+* _Demos to the stakeholders + adoptions due to regular feedback from the customer received during demos_
+* _MVP + documentation hand over by the customer_
+
+
+***
+2. What should you avoid doing or saying to the customer or the team and why?
+
+* _We can never say to the customer that we don’t deliver something. It is all_
+_the matter of proper tasks prioritization and timelines adustments._
+* _Overpromising to the customer as described above_
+* _PO must be a leader for the team and cannot put them under constant_
+_time pressure. Otherwise, people will burn out themselves quickly and will lose respect to their PO._
+
+
+***
+3. When would you be satisfied with your progress of the Minimum Viable Product
+implementation and why?
+
+_I would be satisfied when MVP would bring an adding value for the customer so that client’s goals can be met. In addition, it should be done within given time, budget and with proper quality._
 
 
 
