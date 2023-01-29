@@ -65,9 +65,29 @@ _customer’s needs. Based on that we should collect requirements so that Demico
 4. Do you have any kind of references you could share briefly with the customer
 during the first workshop to demonstrate already some understanding of a similar use case or industry? If so, which (please describe briefly)?
 
-In case team worked on similar features in the past, we could present short PoC during this workshop showing some potential solutions.
+* _In case team worked on similar features in the past, we could present short PoC or prototype during this workshop showing some potential solutions._
 
 
+***
+5. Auch wenn die ganze Projektdokumentation auf Englisch erfolgt und Ihr Team
+Englisch spricht: die Sprache für den ersten Anforderungsworkshop ist überwiegend Deutsch, da sich der Kunde damit wohler fühlt. Haben Sie solche Projekte in der Vergangenheit bereits erlebt und wenn ja, wie war Ihre Erfahrung damit?
+
+_Ja, ich habe in der Vergangenheit mit ähnlichen Situationen zu tun gehabt. Der Kundenkomfort ist sehr wichtig. Ich würde das Thema jedoch flexibel angehen. Wenn es im Team deutschsprachige Personen gibt, würde ich einen Workshop nur mit diesem Teil des Teams organisieren. Wenn jedoch das gesamte Team nur Englisch spricht, würde ich_
+_2_
+_vorschlagen, dass wir versuchen, uns auf Englisch zu unterhalten. Ich würde dem Kunden jedoch vorschlagen, Deutsch zu sprechen, wenn es für ihn bequemer ist, zum Beispiel bei der Beschreibung technischer Themen._
+
+***
+
+
+### B) Follow-up
+
+After a very successful first (remote) Requirements Workshop with the customer “DemiCars” you tackle the follow-up. Your context is:
+* customer has only ordered the workshop including the follow-up so far
+* needs a rough estimation
+* interested in follow-up order for Minimum Viable Product implementation
+* your team consists of a Software Architect, 3 Full Stack developers and you as the Product Owner (and maybe also Team Lead)
+
+Please describe based on the work above and your context (10 Points per question possible, split equally on answers and justification (whenever asked for why)):
 
 
 
