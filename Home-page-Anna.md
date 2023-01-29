@@ -223,7 +223,7 @@ explain why you think of something as good or bad.
 * _Bad leader doesn’t care about your development_
 * _Bad leader puts you under time pressure_
 
-Personally, I was lucky to co-operate only with great and inspiring leaders:)
+_Personally, I was lucky to co-operate only with great and inspiring leaders:)_
 
 ***
 5. Why do you think it is rewarding to be a Team Lead?
